@@ -10,12 +10,16 @@ Debug/
 Release/
 *.user
 *.csproj.user
+*.pubxml.user
+*.publishsettings
 *.suo
 *.userosscache
 *.sln.docstates
 *.VC.db
 *.VC.opendb
 packages/
+TestResults/
+artifacts/
 
 # --- Entorno local -----------------------------------------------------------
 .vscode/
